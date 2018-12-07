@@ -1,0 +1,2 @@
+Welcome to the muellerMatrixCalculator wiki!
+This is a Mueller matrix calculator that is built with python and using pyqt to create a GUI, where different readings are inputted and the output matrix will be displayed. This is not a finished product and contains bugs that will be further addressed.   
